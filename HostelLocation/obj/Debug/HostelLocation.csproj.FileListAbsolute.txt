@@ -1,0 +1,10 @@
+H:\C# Visuals\HostelLocation\HostelLocation\bin\Debug\HostelLocation.exe.config
+H:\C# Visuals\HostelLocation\HostelLocation\bin\Debug\HostelLocation.exe
+H:\C# Visuals\HostelLocation\HostelLocation\bin\Debug\HostelLocation.pdb
+H:\C# Visuals\HostelLocation\HostelLocation\obj\Debug\HostelLocation.csproj.AssemblyReference.cache
+H:\C# Visuals\HostelLocation\HostelLocation\obj\Debug\HostelLocation.HostelLocation.resources
+H:\C# Visuals\HostelLocation\HostelLocation\obj\Debug\HostelLocation.Properties.Resources.resources
+H:\C# Visuals\HostelLocation\HostelLocation\obj\Debug\HostelLocation.csproj.GenerateResource.cache
+H:\C# Visuals\HostelLocation\HostelLocation\obj\Debug\HostelLocation.csproj.CoreCompileInputs.cache
+H:\C# Visuals\HostelLocation\HostelLocation\obj\Debug\HostelLocation.exe
+H:\C# Visuals\HostelLocation\HostelLocation\obj\Debug\HostelLocation.pdb

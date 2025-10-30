@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "H:\\C# Visuals\\HostelLocation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{12EB17B6-AD68-43CA-8D58-5BC5BE9C9B9D}|HostelLocation\\HostelLocation.csproj|h:\\c# visuals\\hostellocation\\hostellocation\\hostellocation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{12EB17B6-AD68-43CA-8D58-5BC5BE9C9B9D}|HostelLocation\\HostelLocation.csproj|solutionrelative:hostellocation\\hostellocation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12EB17B6-AD68-43CA-8D58-5BC5BE9C9B9D}|HostelLocation\\HostelLocation.csproj|h:\\c# visuals\\hostellocation\\hostellocation\\hostellocation.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12EB17B6-AD68-43CA-8D58-5BC5BE9C9B9D}|HostelLocation\\HostelLocation.csproj|solutionrelative:hostellocation\\hostellocation.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12EB17B6-AD68-43CA-8D58-5BC5BE9C9B9D}|HostelLocation\\HostelLocation.csproj|h:\\c# visuals\\hostellocation\\hostellocation\\hostellocation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12EB17B6-AD68-43CA-8D58-5BC5BE9C9B9D}|HostelLocation\\HostelLocation.csproj|solutionrelative:hostellocation\\hostellocation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HostelLocation.Designer.cs",
+              "DocumentMoniker": "H:\\C# Visuals\\HostelLocation\\HostelLocation\\HostelLocation.Designer.cs",
+              "RelativeDocumentMoniker": "HostelLocation\\HostelLocation.Designer.cs",
+              "ToolTip": "H:\\C# Visuals\\HostelLocation\\HostelLocation\\HostelLocation.Designer.cs",
+              "RelativeToolTip": "HostelLocation\\HostelLocation.Designer.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAqwGwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T11:46:28.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HostelLocation.cs",
+              "DocumentMoniker": "H:\\C# Visuals\\HostelLocation\\HostelLocation\\HostelLocation.cs",
+              "RelativeDocumentMoniker": "HostelLocation\\HostelLocation.cs",
+              "ToolTip": "H:\\C# Visuals\\HostelLocation\\HostelLocation\\HostelLocation.cs",
+              "RelativeToolTip": "HostelLocation\\HostelLocation.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAwBEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T11:40:49.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HostelLocation.cs [Design]",
+              "DocumentMoniker": "H:\\C# Visuals\\HostelLocation\\HostelLocation\\HostelLocation.cs",
+              "RelativeDocumentMoniker": "HostelLocation\\HostelLocation.cs",
+              "ToolTip": "H:\\C# Visuals\\HostelLocation\\HostelLocation\\HostelLocation.cs [Design]",
+              "RelativeToolTip": "HostelLocation\\HostelLocation.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T11:33:48.755Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
